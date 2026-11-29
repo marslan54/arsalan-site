@@ -6,7 +6,7 @@ Personal site for my AI automation service. Static HTML, CSS and JS; no build st
 
 | File | What it is |
 |---|---|
-| `index.html` | Home: the problem, three builds, five packages, the care plan, qualifier, FAQ |
+| `index.html` | Home: the problem, four builds, five packages, the care plan, qualifier, FAQ |
 | `audit.html` | The two-workflow audit — the paid front door, $400, five working days |
 | `voice-agent-cost.html` | Free tool: what an AI phone agent costs to run each month |
 | `services.html` | Thirteen services, each opening with the problem it solves |
