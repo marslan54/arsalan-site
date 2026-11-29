@@ -68,3 +68,33 @@ Then, in order:
    Render, or the chat widget is blocked on the new host and fails silently.
 4. In Google Search Console, add the domain as a new property and resubmit
    `sitemap.xml`; the github.io property keeps its own history.
+
+## Telling the search engines about a change
+
+`sitemap.xml` lists all ten pages, and `scripts/sitemap-dates.sh` rewrites each
+`lastmod` from the file's own last commit date, so the dates stay true. Run it after
+editing pages, before pushing.
+
+A sitemap is a standing invitation, not a notification: engines re-read it when they
+feel like it, which on a young domain is slow. **IndexNow** is the push version. One
+request reaches Bing, Yandex, Seznam and Naver, because whichever engine receives it
+tells the others:
+
+```sh
+sh scripts/indexnow.sh /audit.html      # the pages that changed
+sh scripts/indexnow.sh --dry-run        # see what would be sent
+sh scripts/indexnow.sh                  # everything in the sitemap
+```
+
+Ownership is proved by `<key>.txt` at the site root. That key is public by design, so
+it lives in the repository; it is not a secret, and replacing it costs nothing. The
+script finds the key file itself, so there is no key to keep in step by hand.
+
+Google does not take part in IndexNow. Its pages still have to be asked for through
+Search Console → URL Inspection → Request Indexing, about ten a day. Only spend those
+on pages that matter; a re-request does not make an earlier one happen sooner.
+
+Expect **"Discovered – currently not indexed"** (Google) and **"Discovered but not
+crawled"** (Bing) on a new domain. Neither is an error. Both mean the URL is queued
+and nothing is blocking it — the engines are simply not yet convinced the site is
+worth the crawl budget. Links from other sites are what change their mind.
