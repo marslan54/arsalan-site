@@ -1,3 +1,23 @@
+// The bottom call strip would otherwise sit under the hero's own call button,
+// showing the same thing twice. It slides in once that button scrolls away, and
+// slides out again over the footer, which carries its own call button.
+// Without IntersectionObserver it simply stays put.
+(function(){
+  const bar = document.querySelector('.callbar');
+  if (!bar || !('IntersectionObserver' in window)) return;
+  const heroCta = document.querySelector('.hero .btns');
+  const foot = document.querySelector('.foot');
+  let heroGone = !heroCta, footIn = false;
+  const sync = () => {
+    bar.classList.toggle('callbar-up', heroGone);
+    bar.classList.toggle('callbar-foot', footIn);
+  };
+  bar.classList.add('callbar-auto');
+  sync();
+  if (heroCta) new IntersectionObserver(([e]) => { heroGone = !e.isIntersecting; sync(); }, { threshold: 0 }).observe(heroCta);
+  if (foot) new IntersectionObserver(([e]) => { footIn = e.isIntersecting; sync(); }, { threshold: 0 }).observe(foot);
+})();
+
 // Call timer, in step with the 7s CSS loop.
 const clock = document.querySelector('.call-time');
 // We join the call already in progress, so the clock can tick at true 1 second
@@ -22,6 +42,59 @@ runClock();
 still.addEventListener('change', runClock);
 
 // Founder qualifier: four quick questions, the way Goodspeed frames its call.
+// The three-agent story on the home page: Sarah's phone plays her week. Each [data-beat] arrives on its beat,
+// [data-gone] dismisses a notification, and the caption changes on the beats in data-at. With reduced motion,
+// or before the section is seen, it rests on the last beat, which is the finished state.
+(function(){
+  const box = document.querySelector('.team');
+  const tp = box && box.querySelector('.tp');
+  if (!tp) return;
+  const items = [...tp.querySelectorAll('[data-beat]')];
+  const cap = tp.querySelector('.tp-cap');
+  const subs = JSON.parse(cap.dataset.subs), at = JSON.parse(cap.dataset.at);
+  const dots = [...tp.querySelectorAll('.tp-dots button')];
+  const BEAT = 1500, HOLD = 5;
+  const last = Math.max(...items.map(e => +(e.dataset.gone || e.dataset.beat)));
+  const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let beat = last, timer, shown = -1;
+  box.classList.add('tp-ready');
+  function render(b){
+    items.forEach(e => {
+      e.classList.toggle('in', b >= +e.dataset.beat);
+      e.classList.toggle('gone', e.dataset.gone != null && b >= +e.dataset.gone);
+    });
+    let k = 0; at.forEach((t, i) => { if (b >= t) k = i; });
+    if (k !== shown){
+      cap.innerHTML = subs[k]; shown = k;
+      if (!still){ cap.classList.remove('swap'); void cap.offsetWidth; cap.classList.add('swap'); }
+    }
+    // like a real thread: messages start at the top, and once the screen is full the newest stays in view
+    const feed = tp.querySelector('.tp-feed');
+    if (feed) feed.scrollTop = feed.scrollHeight;   // reading scrollHeight lays out the new message first
+    let d = 0; dots.forEach((x, i) => { if (b >= +x.dataset.go) d = i; });
+    dots.forEach((x, i) => x.setAttribute('aria-current', i === d ? 'true' : 'false'));
+  }
+  function play(from){
+    clearTimeout(timer); beat = from; render(beat);
+    if (still) return;
+    (function step(){
+      timer = setTimeout(() => {
+        beat = beat >= last + HOLD ? 1 : beat + 1;
+        render(Math.min(beat, last)); step();
+      }, BEAT);
+    })();
+  }
+  dots.forEach(x => x.addEventListener('click', () => play(+x.dataset.go)));
+  tp.querySelector('.tp-replay').addEventListener('click', () => play(1));
+  render(last);
+  if (still || !('IntersectionObserver' in window)) return;
+  const io = new IntersectionObserver(([e]) => {
+    if (e.isIntersecting){ if (!timer) play(beat >= last ? 1 : beat); }
+    else { clearTimeout(timer); timer = null; }
+  }, { threshold: .3 });
+  io.observe(tp);
+})();
+
 (function(){
   const qual = document.querySelector('.qual');
   if (!qual) return;

@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=90">
+<link rel="stylesheet" href="site.css?v=112">
 <script type="application/ld+json">{
  "@context": "https://schema.org",
  "@graph": [
@@ -478,7 +478,7 @@
 
 <section class="band" id="packages">
   <div class="wrap">
-    <h2 class="h-lg">The work eating your week,<br>done without another hire.</h2>
+    <h2 class="h-lg pack-h">The work eating your week, <br>done without another hire.</h2>
     <p class="lede pack-lede">Contractors put hiring and lead generation at the top of their own list of
       problems. You can't automate your way to another engineer. You can stop needing one for the phone,
       the follow-up and the quoting. Fixed scope, fixed price, and a date it goes live.</p>
@@ -677,38 +677,78 @@
       </div>
     </section>
 
-    <section class="team">
-      <div class="team-head">
-        <p class="eyebrow"><i></i>All three, working together</p>
-        <h3 class="h-sm">A team of agents, not three tools that ignore each other.</h3>
-        <p>A phone bot from one vendor, a texting tool from another and a sequencer from a third will
-        double-book, text someone who already replied, and keep chasing a lead who signed last week. The
-        handover between them is the part nobody sells you, and it is what this buys: one shared record of
-        the customer, a reply on any channel cancelling every remaining step across all three, and one eval
-        set run over the whole chain. <a href="services.html">How the handover works</a>.</p>
+    <section class="team" aria-labelledby="team-h">
+      <div class="tp">
+          <div class="ts-head">
+            <h3 class="ts-title" id="team-h">Never miss a call. <br>Never chase a booked customer.</h3>
+            <p class="ts-sub">Three agents that answer, follow up, and stop the moment someone books. Here is one customer's week, on her phone.</p>
+          </div>
+          <div class="tp-now">
+            <p class="tp-cap" data-subs='["The <b>phone agent</b> answers while you are on a job.","The <b>phone agent</b> offers her Thursday at 2.","A minute later, the <b>text agent</b> sends the booking link.","Three days, no reply.","The <b>follow-up agent</b> sends one friendly reminder.","She books Thursday.","<b>All three agents stop.</b> Nobody chases her again."]' data-at="[1,2,4,7,8,11,12]"><b>All three agents stop.</b> Nobody chases her again.</p>
+            <div class="tp-ctrl">
+              <div class="tp-dots" role="group" aria-label="Jump to a moment">
+                <button type="button" data-go="1" aria-label="The phone agent answers"></button>
+                <button type="button" data-go="4" aria-label="The text agent sends the link"></button>
+                <button type="button" data-go="7" aria-label="The follow-up agent sends a reminder"></button>
+                <button type="button" data-go="11" aria-label="She books and all three stop"></button>
+              </div>
+              <button class="tp-replay" type="button">Play again</button>
+            </div>
+          </div>
+          <p class="ts-foot"><b>Why it matters:</b> buy three tools from three vendors and none of them knows the customer already booked. Buy them as a team and they do. <a href="services.html">How the handover works</a></p>
+
+        <div class="tp-phone" aria-label="Sarah's phone during the week">
+          <div class="tp-screen">
+            <div class="tp-bar"><span>9:41</span><span>Sarah's phone</span></div>
+            <div class="tp-app"><b>Brightline Heating</b>calls and messages</div>
+            <div class="tp-note" data-beat="4" data-gone="6"><small>Messages, now</small>Thanks for calling, Sarah. Here is the link to book Thursday 2pm.</div>
+            <div class="tp-note" data-beat="8" data-gone="10"><small>Mail, Friday 10:00</small><b>Still want that boiler service?</b> Thursday 2pm is still free.</div>
+            <div class="tp-feed">
+              <div class="tp-call" data-beat="1"><small>Tuesday, 6:40pm</small><b>Brightline Heating</b><span class="tp-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></div>
+              <p class="tp-b us" data-beat="2"><small>Phone agent</small>I can book you in. Does Thursday at 2pm work?</p>
+              <p class="tp-b them" data-beat="3"><small>Sarah</small>Let me think about it.</p>
+              <p class="tp-b us" data-beat="5"><small>Text agent, 6:41pm</small>Here is the link to book Thursday 2pm, or any time that suits.</p>
+              <p class="tp-skip" data-beat="7">Three days later</p>
+              <p class="tp-b us" data-beat="9"><small>Follow-up agent, Friday</small>Still want that boiler service? Thursday 2pm is still free.</p>
+              <div class="tp-booked" data-beat="11">Booked: Thursday, 2pm<span>Brightline Heating, boiler service</span></div>
+              <div class="tp-stops" data-beat="12"><p>Phone agent<em>Stopped</em></p><p>Text agent<em>Stopped</em></p><p>Follow-up agent<em>Stopped</em></p></div>
+            </div>
+          </div>
+        </div>
       </div>
 
       <div class="team-buy">
         <div class="team-price">
           <div class="price"><b>$9,500</b><span>all three, about 5 weeks</span></div>
-          <p class="when">$11,500 bought separately. Care plan $750 a month for the team, rather than $300 each.</p>
+          <p class="when"><s>$11,500</s> bought separately <span class="team-save">You save $2,000</span></p>
+          <p class="when">Care plan $750 a month for the team, rather than $300 each.</p>
         </div>
         <div class="team-cta">
-          <p class="phased"><b>You do not have to buy it in one go.</b> Most people should not. Start with whichever
-          one the <a href="audit.html">audit</a> ranks first, run it for a month, then add the next. The price is the
-          same whether the three arrive together or across a quarter, and you stop whenever it stops being worth it.</p>
           <div class="btns">
             <a class="btn btn-lime" href="contact.html">Talk it through <i><svg><use href="#arw"/></svg></i></a>
             <a class="btn btn-line" href="audit.html">Find out which goes first <i><svg><use href="#arw"/></svg></i></a>
           </div>
+          <p class="phased">No need to buy all three at once. Start with whichever the <a href="audit.html">audit</a> ranks first and add the rest when it is worth it. The price is the same either way.</p>
         </div>
       </div>
     </section>
 
-    <p class="pack-note"><b>Also:</b> a landing page built and QA-checked in five days from $1,000, and a signature site in three to four weeks from $4,000. <a href="services.html">Both are on the services page</a>.</p>
-    <p class="pack-note">Something else in mind? Anything custom is quoted after a short call, once the scope is clear. Ongoing work beyond a build runs at $45 an hour.</p>
-
-    
+    <section class="custom-ask" aria-labelledby="custom-h">
+      <div class="custom-copy">
+        <h3 class="custom-title" id="custom-h">Not these three?<br>Tell me the job.</h3>
+        <p>If a task repeats and follows rules, it can usually be handed to an agent, with a person approving the steps that matter. Anything custom is quoted after a short call, once the scope is clear. Ongoing work beyond a build runs at $45 an hour.</p>
+        <div class="btns">
+          <a class="btn btn-lime" href="contact.html" data-book data-pack="Custom agent">Describe your workflow <i><svg><use href="#arw"/></svg></i></a>
+          <a class="btn btn-line" href="services.html">See every service <i><svg><use href="#arw"/></svg></i></a>
+        </div>
+      </div>
+      <div class="custom-built">
+        <p class="custom-label">Already built beyond the three</p>
+        <a class="custom-item" href="invoice-guard.html"><b>Invoice checking</b><span>The model reads supplier invoices; arithmetic decides if they post.</span></a>
+        <a class="custom-item" href="https://marslan54.github.io/recruiter-outreach-agent-demo/" target="_blank" rel="noopener"><b>Recruiter outreach</b><span>Classifies replies and holds anything unclear for a person.</span></a>
+        <a class="custom-item" href="https://marslan54.github.io/site-assistant-demo/" target="_blank" rel="noopener"><b>Website chat assistant</b><span>Answers from your own pages and hands off when it should.</span></a>
+      </div>
+    </section>
   </div>
 </section>
 
@@ -781,7 +821,7 @@
 <section class="band band-cream" id="reviews">
   <div class="wrap">
     <h2 class="h-lg">What clients say.</h2>
-    <p class="lede" style="margin-top:16px">Real feedback from my Upwork contracts, quoted word for word.</p>
+    <p class="lede rev-lede">Real feedback from my Upwork contracts, quoted word for word.</p>
     <div class="revs">
       <figure class="rev">
         <div class="stars" aria-label="5 out of 5">★★★★★</div>
@@ -799,7 +839,7 @@
       </a>
     </div>
 
-    <div class="cta-card" style="margin-top:20px">
+    <div class="cta-card cta-row rev-cta">
       <h2 class="h-sm">Don't take anyone's word for it.</h2>
       <p class="lede">Talk to the AI assistant I built and see how it answers, qualifies and hands over, before you hire me.</p>
       <div class="btns"><a class="btn btn-lime" href="#contact" data-assistant>Try my AI assistant <i><svg><use href="#arw"/></svg></i></a></div>
@@ -811,7 +851,7 @@
   <div class="wrap">
     <h2 class="h-lg">Questions clients ask.</h2>
     <div class="faqs">
-      <details open><summary>What can you automate?</summary><p>Mostly the work around leads and customers: answering calls, texts and website chats, following up, booking appointments, outbound email, recruiting outreach, and moving data between your tools. If a task repeats and follows rules, it can usually be automated, with a person approving the steps that matter.</p></details>
+      <details><summary>What can you automate?</summary><p>Mostly the work around leads and customers: answering calls, texts and website chats, following up, booking appointments, outbound email, recruiting outreach, and moving data between your tools. If a task repeats and follows rules, it can usually be automated, with a person approving the steps that matter.</p></details>
       <details><summary>Which tools do you work with?</summary><p>n8n for workflows; Claude, OpenAI and Gemini for the AI; Vapi and Twilio for calls and SMS; HubSpot, GoHighLevel, Clay, Apollo and Instantly for sales; Cal.com, Slack and Gmail; and TypeScript, Python and Postgres when a project needs real code. The full list is on the <a href="services.html">services page</a>.</p></details>
       <details><summary>How do you stop an AI agent from going wrong?</summary><p>The same way I tested banking software. Every agent ships with automated tests, and conversational ones are put through simulated customers (price pressure, prompt injection, off-topic requests) and graded before launch. They only state facts they were given, never invent prices, and hand over to a person when they should.</p></details>
       <details><summary>How long does a project take?</summary><p>It depends on the scope: a single automation can take days, a full agent with integrations a few weeks. You get the timeline with the quote, before any work starts.</p></details>
@@ -822,7 +862,7 @@
 </section>
 <section class="band band-cream" id="contact">
   <div class="wrap">
-    <div class="cta-card">
+    <div class="cta-card cta-row">
       <h2 class="h-sm">Have work your team still does by hand?</h2>
       <p class="lede">Tell me where the hours go. I'll tell you what an agent can take over, what it shouldn't, and what it would cost.</p>
       <div class="btns">
@@ -830,7 +870,8 @@
         <a class="btn btn-line" href="#contact" data-assistant>Ask my AI assistant <i><svg><use href="#arw"/></svg></i></a>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
 <footer class="foot">
   <div class="wrap">
@@ -884,6 +925,6 @@
 <div class="callbar">
   <a class="btn btn-lime" href="#contact" data-book>Book a 20-min call <i><svg><use href="#arw"/></svg></i></a>
 </div>
-<script src="site.js?v=56"></script>
+<script src="site.js?v=59"></script>
 </body>
 </html>
