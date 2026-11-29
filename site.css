@@ -1847,3 +1847,33 @@ img{display:block;max-width:100%;height:auto}
 .worklink-go svg{width:13px;height:13px}
 @media (max-width:900px){ .worklinks{grid-template-columns:1fr;gap:14px} }
 @media (prefers-reduced-motion:reduce){ .worklink:hover{transform:none} }
+
+/* A reference table inside a guide. .brk above is the dark twin that lives in
+   .calc-out; this one sits on the page's own background, so its rules are ink
+   rather than white. Figures are tabular-nums so a column of prices lines up
+   on the decimal instead of drifting. */
+.dtab{width:100%;border-collapse:collapse;margin:22px 0 6px;font-size:15px}
+.dtab caption{caption-side:bottom;text-align:left;font-size:13px;line-height:1.5;
+  color:var(--dim);padding-top:11px}
+.dtab th{text-align:left;font-size:11px;letter-spacing:.07em;text-transform:uppercase;
+  color:var(--dim);font-weight:500;padding:0 0 9px;border-bottom:1px solid rgba(28,27,31,.18)}
+.dtab td{padding:11px 0;border-bottom:1px solid rgba(28,27,31,.08);
+  vertical-align:baseline;color:var(--dim)}
+.dtab td:first-child{color:var(--forest)}
+.dtab td small{display:block;font-size:12.5px;margin-top:3px;line-height:1.45}
+.dtab th + th,.dtab td + td{text-align:right;padding-left:14px;font-variant-numeric:tabular-nums}
+.dtab tfoot td{border-bottom:0;border-top:1px solid rgba(28,27,31,.28);padding-top:13px;
+  font-weight:500;color:var(--forest)}
+/* The table is the widest thing in a 760px column, so on a phone it scrolls
+   sideways rather than squeezing four figures into no room. */
+.dtab-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media (max-width:620px){
+  /* Two and three column tables shrink to the phone's width: the labels are
+     short enough to wrap, and reading them in place beats sliding a table
+     sideways. Only .dtab-wide, which carries four columns, keeps a floor and
+     scrolls inside .dtab-wrap. */
+  .dtab{font-size:13.5px}
+  .dtab-wide{min-width:430px}
+  .dtab td small{font-size:11.5px}
+  .dtab th + th,.dtab td + td{padding-left:10px}
+}
