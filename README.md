@@ -86,6 +86,14 @@ sh scripts/indexnow.sh --dry-run        # see what would be sent
 sh scripts/indexnow.sh                  # everything in the sitemap
 ```
 
+This runs by itself. `.github/workflows/indexnow.yml` fires on a push to `main`
+that touches any `.html` or `sitemap.xml`, works out which pages the push actually
+changed, waits for GitHub Pages to report that exact commit as built, and only then
+submits — pinging before the CDN has the new version would invite a crawl of the old
+one. Only pages listed in `sitemap.xml` are sent, which is what keeps `privacy.html`
+and `404.html` out of it. You can also run it by hand from the Actions tab, with a
+list of paths or blank for the whole sitemap.
+
 Ownership is proved by `<key>.txt` at the site root. That key is public by design, so
 it lives in the repository; it is not a secret, and replacing it costs nothing. The
 script finds the key file itself, so there is no key to keep in step by hand.

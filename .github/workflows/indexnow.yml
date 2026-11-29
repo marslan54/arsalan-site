@@ -1,0 +1,133 @@
+# Tell the search engines which pages changed, once they are actually serving.
+#
+# Pinging IndexNow straight after a push would invite a crawl of the version
+# still on the CDN, so this waits for GitHub Pages to report the very commit
+# that triggered it as built, and only then submits.
+#
+# Google takes no part in IndexNow, so nothing here reaches it. Its pages are
+# still requested by hand in Search Console.
+
+name: IndexNow
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**.html'
+      - 'sitemap.xml'
+  workflow_dispatch:
+    inputs:
+      paths:
+        description: 'Paths to submit, space separated. Blank submits the whole sitemap.'
+        required: false
+        default: ''
+      dry_run:
+        description: 'Show what would be sent without sending it'
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: read
+  pages: read
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Work out which pages changed
+        id: pick
+        env:
+          EVENT: ${{ github.event_name }}
+          BEFORE: ${{ github.event.before }}
+          SHA: ${{ github.sha }}
+          MANUAL: ${{ github.event.inputs.paths }}
+        run: |
+          set -eu
+
+          run=no      # is there anything to send?
+          paths=''    # empty with run=yes means "the whole sitemap"
+
+          if [ "$EVENT" = "workflow_dispatch" ]; then
+            run=yes
+            paths="$MANUAL"
+          else
+            # A new branch, a force push or a first commit leaves no usable
+            # "before"; fall back to the single commit rather than guessing.
+            case "$BEFORE" in
+              ''|0000000000000000000000000000000000000000) range="$SHA^..$SHA" ;;
+              *) range="$BEFORE..$SHA" ;;
+            esac
+            echo "range: $range"
+
+            for f in $(git diff --name-only --diff-filter=ACMR "$range" -- '*.html'); do
+              case "$f" in
+                mocks/*)    continue ;;          # fixtures, not pages
+                index.html) paths="$paths /" ;;
+                *)          paths="$paths /$f" ;;
+              esac
+            done
+
+            if [ -n "$paths" ]; then
+              run=yes
+            elif git diff --name-only "$range" | grep -qx 'sitemap.xml'; then
+              # The sitemap moved without any page changing: the dates were
+              # refreshed, so offer the lot rather than guessing a subset.
+              echo "sitemap changed on its own"
+              run=yes
+            fi
+          fi
+
+          # Submit only what the sitemap lists. Pages we deliberately keep from
+          # crawlers (privacy.html is disallowed in robots.txt) must not be
+          # pushed at an engine we have just told not to fetch them.
+          keep=''
+          for p in $paths; do
+            if grep -qF "<loc>https://agentfoundry.studio$p</loc>" sitemap.xml; then
+              keep="$keep $p"
+            else
+              echo "skipping $p — not in sitemap.xml"
+            fi
+          done
+
+          # Every candidate was filtered out, so there is nothing left to say.
+          if [ -n "$paths" ] && [ -z "$keep" ]; then run=no; fi
+
+          echo "run=$run"            >> "$GITHUB_OUTPUT"
+          echo "paths=$(echo $keep)" >> "$GITHUB_OUTPUT"
+          echo "run=$run, paths=${keep:-<whole sitemap>}"
+
+      - name: Wait for Pages to serve this commit
+        if: steps.pick.outputs.run == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          SHA: ${{ github.sha }}
+        run: |
+          set -eu
+          for i in $(seq 1 40); do
+            out=$(gh api "repos/$REPO/pages/builds/latest" -q '[.commit,.status]|@tsv' 2>/dev/null || printf '\t')
+            commit=$(printf '%s' "$out" | cut -f1)
+            status=$(printf '%s' "$out" | cut -f2)
+            echo "$i: ${status:-?} ${commit:-?}"
+            if [ "$status" = "built" ] && [ "$commit" = "$SHA" ]; then
+              echo "Pages is serving $SHA"
+              exit 0
+            fi
+            sleep 15
+          done
+          echo "::warning::Pages did not report $SHA as built within 10 minutes. Submitting anyway; the engines may fetch the previous version."
+
+      - name: Submit to IndexNow
+        if: steps.pick.outputs.run == 'yes'
+        env:
+          DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
+        run: sh scripts/indexnow.sh $DRY ${{ steps.pick.outputs.paths }}
