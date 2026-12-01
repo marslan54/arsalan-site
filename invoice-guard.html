@@ -21,12 +21,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=112">
+<link rel="stylesheet" href="site.css?v=115">
 <script>document.documentElement.classList.add('ig-js')</script>
 <style>
 /* Invoice Guard page. Uses the site's tokens only; nothing here sets a colour or a face of its own. */
 .ig{--ig-ok:#2F5320;--ig-ok-bg:#E7F0D2;--ig-warn:#8A5A0B;--ig-warn-bg:#FBF0D9;--ig-bad:#9B3B25;--ig-bad-bg:#F8E4DE;--ig-ease:cubic-bezier(.2,.7,.2,1)}
-.ig .band{padding-top:88px;padding-bottom:88px}
+.ig .band{padding-top:80px;padding-bottom:80px}
+@media (max-width:900px){.ig .band{padding-top:64px;padding-bottom:64px}}
 .ig h2.h-lg{max-width:22ch;margin-bottom:18px}
 .ig .lede{color:var(--forest);opacity:.78}
 .ig .cta-card .lede{color:var(--on-dark-dim);opacity:1;max-width:58ch}
@@ -201,7 +202,7 @@
 
 /* ---- phones */
 @media (max-width:620px){
-  .ig .band{padding-top:56px;padding-bottom:56px}
+  .ig .band{padding-top:46px;padding-bottom:46px}
   .ig .ig-dashsec{padding-bottom:40px}
   .ig .ig-next{padding-top:56px;padding-bottom:24px}
   .ig .ig-close{padding-top:0;padding-bottom:48px}
