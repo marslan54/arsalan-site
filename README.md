@@ -72,9 +72,18 @@ Then, in order:
 
 ## Telling the search engines about a change
 
-`sitemap.xml` lists all ten pages, and `scripts/sitemap-dates.sh` rewrites each
-`lastmod` from the file's own last commit date, so the dates stay true. Run it after
-editing pages, before pushing.
+`sitemap.xml` lists every public page, and its `lastmod` dates update themselves:
+`.githooks/pre-commit` runs `scripts/sitemap-dates.sh --staged` on every commit, so any
+sitemap page in the commit gets that day's date and `sitemap.xml` rides along in the
+same commit. A commit that touches only CSS or scripts leaves the dates alone, because
+the page content did not change. Hooks are switched on per clone, once:
+
+```sh
+git config core.hooksPath .githooks
+```
+
+`sh scripts/sitemap-dates.sh` with no argument resyncs every date from git history,
+for a fresh clone or after a commit made without the hook.
 
 A sitemap is a standing invitation, not a notification: engines re-read it when they
 feel like it, which on a young domain is slow. **IndexNow** is the push version. One

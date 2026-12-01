@@ -1,0 +1,9 @@
+#!/bin/sh
+# Before each commit: give every sitemap page in this commit today's <lastmod>,
+# and add sitemap.xml to the same commit. Enabled with:
+#   git config core.hooksPath .githooks
+set -eu
+root="$(git rev-parse --show-toplevel)"
+git diff --cached --name-only --diff-filter=ACMR | grep -q '\.html$' || exit 0
+sh "$root/scripts/sitemap-dates.sh" --staged
+git add "$root/sitemap.xml"
