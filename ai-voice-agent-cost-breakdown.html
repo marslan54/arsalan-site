@@ -7,7 +7,7 @@
 <meta name="description" content="The advertised $0.05 a minute is one of five line items. Every component price, taken from the vendors' own published rates and checked on 29 November 2026, with the method and the sources.">
 <link rel="canonical" href="https://agentfoundry.studio/ai-voice-agent-cost-breakdown.html">
 <meta property="og:type" content="article">
-<meta property="og:site_name" content="Muhammad Arsalan">
+<meta property="og:site_name" content="Agent Foundry">
 <meta property="og:locale" content="en_GB">
 <meta property="og:url" content="https://agentfoundry.studio/ai-voice-agent-cost-breakdown.html">
 <meta property="og:title" content="What an AI Voice Agent Actually Costs Per Minute (2026 Figures)">
@@ -46,7 +46,16 @@
     "name": "Muhammad Arsalan"
    },
    "publisher": {
-    "@id": "https://agentfoundry.studio/#person"
+    "@type": "Organization",
+    "@id": "https://agentfoundry.studio/#business",
+    "name": "Agent Foundry",
+    "url": "https://agentfoundry.studio/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://agentfoundry.studio/assets/icon-512.png",
+     "width": 512,
+     "height": 512
+    }
    },
    "image": "https://agentfoundry.studio/assets/og-cover.jpg",
    "mainEntityOfPage": {
@@ -57,9 +66,23 @@
   {
    "@type": "BreadcrumbList",
    "itemListElement": [
-    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://agentfoundry.studio/"},
-    {"@type": "ListItem", "position": 2, "name": "Free tools", "item": "https://agentfoundry.studio/tools.html"},
-    {"@type": "ListItem", "position": 3, "name": "What an AI voice agent costs per minute"}
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://agentfoundry.studio/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Free tools",
+     "item": "https://agentfoundry.studio/tools.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "What an AI voice agent costs per minute"
+    }
    ]
   },
   {
@@ -68,27 +91,42 @@
     {
      "@type": "Question",
      "name": "Why is the real cost higher than the advertised rate?",
-     "acceptedAnswer": {"@type": "Answer", "text": "The advertised $0.05 a minute is the platform's own hosting fee. Transcription, the language model, the voice and the phone line are billed separately at cost. Added together those four are worth roughly as much again as the hosting fee, and at the top of the range rather more."}
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The advertised $0.05 a minute is the platform's own hosting fee. Transcription, the language model, the voice and the phone line are billed separately at cost. Added together those four are worth roughly as much again as the hosting fee, and at the top of the range rather more."
+     }
     },
     {
      "@type": "Question",
      "name": "Why give a range instead of one number?",
-     "acceptedAnswer": {"@type": "Answer", "text": "The language model alone is published between $0.0077 and $0.0452 a minute, a spread of almost six times, and the voice spans $0.0146 to $0.0238. Which model and voice you pick moves the total by about half. Choosing a single figure inside those ranges would mean inventing one."}
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The language model alone is published between $0.0077 and $0.0452 a minute, a spread of almost six times, and the voice spans $0.0146 to $0.0238. Which model and voice you pick moves the total by about half. Choosing a single figure inside those ranges would mean inventing one."
+     }
     },
     {
      "@type": "Question",
      "name": "How many minutes does a receptionist's salary buy?",
-     "acceptedAnswer": {"@type": "Answer", "text": "US employer cost for a receptionist averages $26.10 an hour including benefits, about $4,524 a month for full-time cover. At the top of the per-minute range that same money buys roughly 33,000 minutes of agent talk time a month. The comparison is talk time against employment, and a receptionist does a great deal that is not talking."}
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "US employer cost for a receptionist averages $26.10 an hour including benefits, about $4,524 a month for full-time cover. At the top of the per-minute range that same money buys roughly 33,000 minutes of agent talk time a month. The comparison is talk time against employment, and a receptionist does a great deal that is not talking."
+     }
     },
     {
      "@type": "Question",
      "name": "What does the per-minute figure leave out?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Building the agent, testing it, and maintaining it when the model underneath changes. Also the calls it hands to a person, which cost you both the minutes and the person. The per-minute number is the running cost of the talking, and it is the smaller half of what an agent costs to own."}
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Building the agent, testing it, and maintaining it when the model underneath changes. Also the calls it hands to a person, which cost you both the minutes and the person. The per-minute number is the running cost of the talking, and it is the smaller half of what an agent costs to own."
+     }
     },
     {
      "@type": "Question",
      "name": "Are these figures still current?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Every figure here was read from the vendor's own published pricing on 29 November 2026 and the page says so. Published rates move. The method section explains how to re-check each one in a few minutes."}
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Every figure here was read from the vendor's own published pricing on 29 November 2026 and the page says so. Published rates move. The method section explains how to re-check each one in a few minutes."
+     }
     }
    ]
   }

@@ -7,7 +7,7 @@
 <meta name="description" content="Work out the real monthly running cost of an AI voice agent: platform, transcription, model, voice and the phone line, using Vapi's own published component prices. No email required.">
 <link rel="canonical" href="https://agentfoundry.studio/voice-agent-cost.html">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Muhammad Arsalan">
+<meta property="og:site_name" content="Agent Foundry">
 <meta property="og:locale" content="en_GB">
 <meta property="og:url" content="https://agentfoundry.studio/voice-agent-cost.html">
 <meta property="og:title" content="AI Voice Agent Cost Calculator">
@@ -39,14 +39,44 @@
    "operatingSystem": "Any",
    "url": "https://agentfoundry.studio/voice-agent-cost.html",
    "description": "Estimates the monthly running cost of an AI phone agent from published component prices: platform, transcription, language model, voice synthesis and telephony.",
-   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-   "author": {"@type": "Person", "@id": "https://agentfoundry.studio/#person", "name": "Muhammad Arsalan"}
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "author": {
+    "@type": "Person",
+    "@id": "https://agentfoundry.studio/#person",
+    "name": "Muhammad Arsalan"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://agentfoundry.studio/#business",
+    "name": "Agent Foundry",
+    "url": "https://agentfoundry.studio/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://agentfoundry.studio/assets/icon-512.png",
+     "width": 512,
+     "height": 512
+    }
+   }
   },
   {
    "@type": "BreadcrumbList",
    "itemListElement": [
-    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://agentfoundry.studio/"},
-    {"@type": "ListItem", "position": 2, "name": "Voice agent cost calculator", "item": "https://agentfoundry.studio/voice-agent-cost.html"}
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://agentfoundry.studio/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Voice agent cost calculator",
+     "item": "https://agentfoundry.studio/voice-agent-cost.html"
+    }
    ]
   },
   {
@@ -55,22 +85,34 @@
     {
      "@type": "Question",
      "name": "Why is the advertised per-minute price not what I pay?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Because the headline rate is only the platform's own hosting fee. Vapi advertises $0.05 a minute, and that figure does not include transcription, the language model, voice synthesis or the phone line. Those are billed separately, at cost, and together they are usually worth more than the hosting fee itself."}
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Because the headline rate is only the platform's own hosting fee. Vapi advertises $0.05 a minute, and that figure does not include transcription, the language model, voice synthesis or the phone line. Those are billed separately, at cost, and together they are usually worth more than the hosting fee itself."
+     }
     },
     {
      "@type": "Question",
      "name": "Why is the answer a range instead of one number?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Because the model and voice you choose move the cost several times over. Vapi publishes the language model at $0.0077 to $0.0452 a minute depending on the model. Picking a single number inside that range would mean inventing one, so this shows both ends and lets you see where you would land."}
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Because the model and voice you choose move the cost several times over. Vapi publishes the language model at $0.0077 to $0.0452 a minute depending on the model. Picking a single number inside that range would mean inventing one, so this shows both ends and lets you see where you would land."
+     }
     },
     {
      "@type": "Question",
      "name": "Who do I pay?",
-     "acceptedAnswer": {"@type": "Answer", "text": "The vendors, directly, on your own accounts. I do not resell minutes or add a margin to them. If I build the agent, you pay me once for the build, and the running cost on this page goes to Vapi and your phone carrier."}
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The vendors, directly, on your own accounts. I do not resell minutes or add a margin to them. If I build the agent, you pay me once for the build, and the running cost on this page goes to Vapi and your phone carrier."
+     }
     },
     {
      "@type": "Question",
      "name": "Does this include the cost of building the agent?",
-     "acceptedAnswer": {"@type": "Answer", "text": "No. This is the monthly running cost only. The build is a separate one-off cost, and the optional care plan that keeps the agent current is separate again."}
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. This is the monthly running cost only. The build is a separate one-off cost, and the optional care plan that keeps the agent current is separate again."
+     }
     }
    ]
   }

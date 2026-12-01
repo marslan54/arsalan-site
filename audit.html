@@ -7,7 +7,7 @@
 <meta name="description" content="Before you pay for a build: I take your two most expensive workflows apart, price them per month, and rank what to automate first. $400 flat, five working days, money back if it is not worth acting on.">
 <link rel="canonical" href="https://agentfoundry.studio/audit.html">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Muhammad Arsalan">
+<meta property="og:site_name" content="Agent Foundry">
 <meta property="og:locale" content="en_GB">
 <meta property="og:url" content="https://agentfoundry.studio/audit.html">
 <meta property="og:title" content="The Two-Workflow Audit — $400 flat, five working days">
@@ -39,9 +39,21 @@
    "url": "https://agentfoundry.studio/audit.html",
    "serviceType": "Business process automation audit",
    "provider": {
-    "@type": "Person",
-    "@id": "https://agentfoundry.studio/#person",
-    "name": "Muhammad Arsalan"
+    "@type": "Organization",
+    "@id": "https://agentfoundry.studio/#business",
+    "name": "Agent Foundry",
+    "url": "https://agentfoundry.studio/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://agentfoundry.studio/assets/icon-512.png",
+     "width": 512,
+     "height": 512
+    },
+    "founder": {
+     "@type": "Person",
+     "@id": "https://agentfoundry.studio/#person",
+     "name": "Muhammad Arsalan"
+    }
    },
    "areaServed": "Worldwide",
    "offers": {
@@ -55,8 +67,18 @@
   {
    "@type": "BreadcrumbList",
    "itemListElement": [
-    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://agentfoundry.studio/"},
-    {"@type": "ListItem", "position": 2, "name": "The Two-Workflow Audit", "item": "https://agentfoundry.studio/audit.html"}
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://agentfoundry.studio/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "The Two-Workflow Audit",
+     "item": "https://agentfoundry.studio/audit.html"
+    }
    ]
   },
   {
@@ -65,42 +87,66 @@
     {
      "@type": "Question",
      "name": "Have you actually done this before?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Yes. Seven years of it. I have spent my career as a forward-deployed engineer, sitting inside other people's operations at TPS Worldwide, Meezan Bank, Folio3 and Staples Canada: learning how the work really flows, finding the step where it breaks, and saying what to do about it. That is this audit, with a fixed scope and a report at the end. On top of that I have built three of these agents end to end, so the costs and timelines I put against a build come from having done the build."}
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Seven years of it. I have spent my career as a forward-deployed engineer, sitting inside other people's operations at TPS Worldwide, Meezan Bank, Folio3 and Staples Canada: learning how the work really flows, finding the step where it breaks, and saying what to do about it. That is this audit, with a fixed scope and a report at the end. On top of that I have built three of these agents end to end, so the costs and timelines I put against a build come from having done the build."
+     }
     },
     {
      "@type": "Question",
      "name": "Will you just tell me to hire you for a build?",
-     "acceptedAnswer": {"@type": "Answer", "text": "No. The sheet follows your numbers. If a $40-a-month off-the-shelf tool solves your problem, that is what the plan will say, and I will name the tool. I would rather lose a build than have you pay me for one that does not pay you back."}
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The sheet follows your numbers. If a $40-a-month off-the-shelf tool solves your problem, that is what the plan will say, and I will name the tool. I would rather lose a build than have you pay me for one that does not pay you back."
+     }
     },
     {
      "@type": "Question",
      "name": "What do you need from me?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Time for two calls, the first about 60 to 90 minutes and the walkthrough about 45. Rough numbers on team size and volumes if you have them. No logins, and no access to your systems."}
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Time for two calls, the first about 60 to 90 minutes and the walkthrough about 45. Rough numbers on team size and volumes if you have them. No logins, and no access to your systems."
+     }
     },
     {
      "@type": "Question",
      "name": "Is the demo number a real agent, or a recording?",
-     "acceptedAnswer": {"@type": "Answer", "text": "It is the same voice agent I build for clients, on a real number, loaded with your services and prices. Ask it something it has no answer for and it should say so rather than invent one, which is the behaviour worth testing. The number is mine and it comes down at the end of the audit week. If you go ahead with a build, the agent moves into your own Twilio and Vapi accounts."}
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is the same voice agent I build for clients, on a real number, loaded with your services and prices. Ask it something it has no answer for and it should say so rather than invent one, which is the behaviour worth testing. The number is mine and it comes down at the end of the audit week. If you go ahead with a build, the agent moves into your own Twilio and Vapi accounts."
+     }
     },
     {
      "@type": "Question",
      "name": "What if my problem is bigger than two workflows?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Then I start with the two most expensive ones, because that is where the money is. If the walkthrough shows you need a wider map than that, I will tell you on the call and quote it separately rather than quietly running over."}
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Then I start with the two most expensive ones, because that is where the money is. If the walkthrough shows you need a wider map than that, I will tell you on the call and quote it separately rather than quietly running over."
+     }
     },
     {
      "@type": "Question",
      "name": "What if the honest answer is to automate nothing?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Then that is what the walkthrough says, and it is a useful answer. Plenty of businesses are too small, too varied or too seasonal for this to pay back yet. Knowing that for $400 is cheaper than finding out for $3,500."}
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Then that is what the walkthrough says, and it is a useful answer. Plenty of businesses are too small, too varied or too seasonal for this to pay back yet. Knowing that for $400 is cheaper than finding out for $3,500."
+     }
     },
     {
      "@type": "Question",
      "name": "How does the refund work?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Say so on the walkthrough call and I refund the full $400. No form and no argument. You keep the sheet and the plan either way."}
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Say so on the walkthrough call and I refund the full $400. No form and no argument. You keep the sheet and the plan either way."
+     }
     },
     {
      "@type": "Question",
      "name": "Does the $400 come off a build?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Yes. If you go ahead with a build within 60 days, the $400 comes off the price of it."}
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. If you go ahead with a build within 60 days, the $400 comes off the price of it."
+     }
     }
    ]
   }

@@ -36,34 +36,92 @@
    "@id": "https://agentfoundry.studio/contact.html#page",
    "url": "https://agentfoundry.studio/contact.html",
    "name": "Contact Agent Foundry",
-   "mainEntity": {"@id": "https://agentfoundry.studio/#person"}
+   "mainEntity": {
+    "@id": "https://agentfoundry.studio/#person"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://agentfoundry.studio/#business",
+    "name": "Agent Foundry",
+    "url": "https://agentfoundry.studio/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://agentfoundry.studio/assets/icon-512.png",
+     "width": 512,
+     "height": 512
+    }
+   }
   },
   {
    "@type": "Person",
    "@id": "https://agentfoundry.studio/#person",
    "name": "Muhammad Arsalan",
    "jobTitle": "Forward-deployed engineer",
-   "address": {"@type": "PostalAddress", "addressLocality": "Karachi", "addressCountry": "PK"},
-   "sameAs": ["https://github.com/marslan54", "https://www.upwork.com/freelancers/~010d986b146a33f9f5"]
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Karachi",
+    "addressCountry": "PK"
+   },
+   "sameAs": [
+    "https://github.com/marslan54",
+    "https://www.upwork.com/freelancers/~010d986b146a33f9f5"
+   ],
+   "worksFor": {
+    "@id": "https://agentfoundry.studio/#business"
+   }
   },
   {
    "@type": "BreadcrumbList",
    "itemListElement": [
-    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://agentfoundry.studio/"},
-    {"@type": "ListItem", "position": 2, "name": "Contact", "item": "https://agentfoundry.studio/contact.html"}
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://agentfoundry.studio/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Contact",
+     "item": "https://agentfoundry.studio/contact.html"
+    }
    ]
   },
   {
    "@type": "FAQPage",
    "mainEntity": [
-    {"@type": "Question", "name": "What happens on the call?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Twenty minutes, no slide deck. You describe what is slipping, I ask what a receptionist would ask, and by the end you have either a rough price and timeline or an honest reason not to bother. If a cheap off-the-shelf tool solves it, I will name the tool."}},
-    {"@type": "Question", "name": "What time zone are you in?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Karachi, UTC+5. Calls are bookable Monday to Friday, 9am to 1pm and 5pm to 10pm Pakistan time, which covers the UK morning and the US east coast morning. The booking page shows the slots in your own time zone."}},
-    {"@type": "Question", "name": "How quickly do you reply?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Within one working day, and usually the same day. Messages reach one person rather than an inbox, so nothing sits in a queue waiting to be triaged."}},
-    {"@type": "Question", "name": "Do I need to prepare anything?",
-     "acceptedAnswer": {"@type": "Answer", "text": "No. If you happen to know roughly how many calls you miss in a week, or how long it takes someone to reply to a new enquiry, that makes the call faster. If not, we will work it out together."}}
+    {
+     "@type": "Question",
+     "name": "What happens on the call?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Twenty minutes, no slide deck. You describe what is slipping, I ask what a receptionist would ask, and by the end you have either a rough price and timeline or an honest reason not to bother. If a cheap off-the-shelf tool solves it, I will name the tool."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What time zone are you in?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Karachi, UTC+5. Calls are bookable Monday to Friday, 9am to 1pm and 5pm to 10pm Pakistan time, which covers the UK morning and the US east coast morning. The booking page shows the slots in your own time zone."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How quickly do you reply?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Within one working day, and usually the same day. Messages reach one person rather than an inbox, so nothing sits in a queue waiting to be triaged."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need to prepare anything?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. If you happen to know roughly how many calls you miss in a week, or how long it takes someone to reply to a new enquiry, that makes the call faster. If not, we will work it out together."
+     }
+    }
    ]
   }
  ]
