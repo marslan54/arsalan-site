@@ -2218,3 +2218,32 @@ figure.rev{margin:0}
 .tl-faq{margin-top:48px}
 .tl-faq .faqs{margin-top:16px}
 @media (max-width:620px){.tl-faq{margin-top:36px}}
+
+/* ---------- related pages: three next reads above each page's closing card ---------- */
+.related{margin:48px 0 28px}
+.rel-h{font-size:12px;font-weight:650;letter-spacing:.07em;text-transform:uppercase;color:var(--dim);margin:0 0 14px}
+.related{max-width:720px}
+.rel-list{display:grid;grid-template-columns:1fr;gap:10px}
+#before .related{max-width:none}
+#before .rel-list{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media (max-width:980px){#before .rel-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.rel-item{position:relative;display:flex;flex-direction:column;gap:4px;background:var(--paper);border:1px solid var(--line-warm);border-radius:14px;padding:16px 52px 16px 18px;
+  transition:border-color .25s ease,transform .25s cubic-bezier(.2,.7,.2,1)}
+.band-cream .rel-item{background:var(--paper)}
+.rel-kind{font-size:11.5px;font-weight:650;letter-spacing:.07em;text-transform:uppercase;color:var(--dim)}
+.rel-item b{font-size:16px;font-weight:600;line-height:1.3;letter-spacing:-.01em}
+.rel-why{font-size:14px;line-height:1.45;color:var(--dim)}
+.rel-item i{position:absolute;right:14px;top:16px;width:28px;height:28px;border-radius:50%;background:var(--lime);display:grid;place-items:center;transition:transform .25s ease}
+.rel-item i svg{width:13px;height:13px}
+.rel-item:hover{border-color:var(--forest);transform:translateY(-2px)}
+.rel-item:hover i{transform:translateX(3px)}
+#before{padding-top:0}
+#before .related{margin:0}
+.svc-guide{display:inline-block;margin-top:10px;font-size:14px;font-weight:500;color:var(--forest);border-bottom:1px solid var(--lime);padding-bottom:1px}
+.svc-guide:hover{border-color:var(--forest)}
+@media (max-width:620px){
+  .related{margin:36px 0 22px}
+  #before .rel-list{grid-template-columns:1fr;gap:10px}
+  .rel-item{padding:14px 50px 14px 16px}
+}
+@media (prefers-reduced-motion:reduce){.rel-item,.rel-item i{transition:none}.rel-item:hover{transform:none}}
