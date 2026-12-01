@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=118">
+<link rel="stylesheet" href="site.css?v=121">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -291,18 +291,16 @@
     </figcaption>
     <div class="reel-dots"><i></i><i></i><i></i></div>
   </figure>
-  <p class="svc-meta">13 services &middot; fixed price from $1,000 &middot; most builds live inside two weeks</p>
+  <p class="svc-meta">13 services &middot; builds at a fixed price from $1,000 &middot; testing from $45 an hour</p>
 </section>
 
 <section class="band" id="agents">
   <div class="wrap">
     <div class="svc-head"><span class="svc-num">01</span><h2 class="h-lg">AI agents &amp; automation</h2></div>
     <p class="svc-intro">Agents and workflows that do real work in your business, with guardrails, retries and a person in the loop where it matters.</p>
-    <p class="svc-count">Eight services, 01 to 08.</p>
-    <p class="svc-price">Most of this ships as a fixed-price package, from $1,000, with a date it goes live.
-      <a href="index.html#packages">See the five packages</a></p>
+    <p class="svc-facts"><span>8 services</span><span>Fixed price from $1,000</span><span>A go-live date before work starts</span><a href="index.html#packages">See the four packages <i aria-hidden="true"><svg><use href="#arw"/></svg></i></a></p>
     <div class="svc-list">
-      <article class="svc">
+      <article class="svc" data-reveal>
         <div class="svc-art shot" aria-hidden="true"><span class="svc-n">01</span><img src="assets/call-live.jpg" alt="A live call console showing Ava answering for Brightline Heating, with the caller's transcript, the approved price list and tomorrow's diary" loading="lazy"></div>
         <div class="svc-body">
           <p class="pain svc-pain">The phone rings while the crew is on site, and voicemail is where those enquiries go to die.</p>
@@ -321,7 +319,7 @@
           <a class="more" href="https://marslan54.github.io/voice-agent-demo" target="_blank" rel="noopener">Hear a real call</a>
         </div>
       </article>
-      <article class="svc">
+      <article class="svc" data-reveal>
         <div class="svc-art shot"><span class="svc-n">02</span><img src="assets/chat-widget.jpg" alt="A dental practice website with the chat assistant open, answering a fees question with the source page cited, and admitting it cannot see live availability" loading="lazy"></div>
         <div class="svc-body">
           <p class="pain svc-pain">Visitors ask the same five questions every day, and nobody is at the desk at 10pm.</p>
@@ -340,7 +338,7 @@
           <a class="more" href="index.html#contact" data-assistant>Talk to my assistant</a>
         </div>
       </article>
-      <article class="svc">
+      <article class="svc" data-reveal>
         <div class="svc-art shot" aria-hidden="true"><span class="svc-n">03</span><img src="assets/ph-sms.jpg" alt="A phone message thread where a missed call is answered by text in under a second, qualified, and booked" loading="lazy"></div>
         <div class="svc-body">
           <p class="pain svc-pain">The enquiry arrived at 7pm and got its reply the next morning.</p>
@@ -359,7 +357,7 @@
           <a class="more" href="https://marslan54.github.io/speed-to-lead-agent-demo" target="_blank" rel="noopener">Watch a conversation</a>
         </div>
       </article>
-      <article class="svc">
+      <article class="svc" data-reveal>
         <div class="svc-art shot"><span class="svc-n">04</span><img src="assets/workflow.jpg" alt="An n8n workflow canvas: webhook, dedupe, Claude classification, a Slack approval step waiting, and a HubSpot write, with retry and error routing noted" loading="lazy"></div>
         <div class="svc-body">
           <p class="pain svc-pain">The same information gets typed into three systems by someone who should be doing something else.</p>
@@ -378,7 +376,7 @@
           <a class="more" href="https://marslan54.github.io/recruiter-outreach-agent-demo" target="_blank" rel="noopener">See a workflow run</a>
         </div>
       </article>
-      <article class="svc">
+      <article class="svc" data-reveal>
         <div class="svc-art shot" aria-hidden="true"><span class="svc-n">05</span><img src="assets/seq-stop.jpg" alt="The same board the moment a prospect replies, with every remaining step cancelled" loading="lazy"></div>
         <div class="svc-body">
           <p class="pain svc-pain">Outbound stops the week the person doing it gets busy, and never quite restarts.</p>
@@ -397,7 +395,7 @@
           <a class="more" href="https://marslan54.github.io/outbound-engine-demo" target="_blank" rel="noopener">See the recorded run</a>
         </div>
       </article>
-      <article class="svc">
+      <article class="svc" data-reveal>
         <div class="svc-art shot"><span class="svc-n">06</span><img src="assets/integrations.jpg" alt="An integrations console showing HubSpot, Twilio, Cal.com, Slack, Postgres and Gmail connected, with sync state, a model-spend ceiling and schema checks" loading="lazy"></div>
         <div class="svc-body">
           <p class="pain svc-pain">Two tools that both hold your customer data and have never spoken to each other.</p>
@@ -413,9 +411,10 @@
               <li>A test per integration, running in your pipeline</li>
             </ul>
           </details>
+          <a class="more" href="index.html#contact" data-book>Scope it on a 20-min call</a>
         </div>
       </article>
-      <article class="svc">
+      <article class="svc" data-reveal>
         <div class="svc-art shot"><span class="svc-n">07</span><img src="assets/mcp-server.jpg" alt="An MCP server admin view listing the four tools an agent may call with read or write scope, one tool withheld, and an audit log of every call" loading="lazy"></div>
         <div class="svc-body">
           <p class="pain svc-pain">You want an AI assistant on your internal systems without handing it the keys to everything.</p>
@@ -431,9 +430,10 @@
               <li>A test for each tool, plus a dry-run mode</li>
             </ul>
           </details>
+          <a class="more" href="index.html#contact" data-book>Scope it on a 20-min call</a>
         </div>
       </article>
-      <article class="svc">
+      <article class="svc" data-reveal>
         <div class="svc-art shot" aria-hidden="true"><span class="svc-n">08</span><img src="assets/lp-dental.jpg" alt="A landing page built for a dental practice" loading="lazy"></div>
         <div class="svc-body">
           <p class="pain svc-pain">The campaign starts Monday and the page is still in somebody's queue.</p>
@@ -465,15 +465,15 @@
   <div class="wrap">
     <div class="svc-head"><span class="svc-num">02</span><h2 class="h-lg">AI testing &amp; QA</h2></div>
     <p class="svc-intro">Seven years of QA on banking and payment systems, now applied to AI: proof that your agent, chatbot or app gives the right answer before customers rely on it.</p>
-    <p class="svc-count">Five services, 09 to 13.</p>
-    <div class="stats svc-stats">
+    <p class="svc-facts"><span>5 services</span><span>$45 an hour, or a fixed price once scoped</span></p>
+    <div class="stats svc-stats" data-reveal>
       <div class="stat"><b>8,000+</b><span>automated test cases on a live payment platform</span></div>
       <div class="stat"><b>30%</b><span>fewer deployment errors after pipeline integration</span></div>
       <div class="stat"><b>7 years</b><span>QA on banking and payments</span></div>
       <div class="stat"><b>ACS</b><span>certified QA engineer and software tester</span></div>
     </div>
     <div class="svc-list">
-      <article class="svc">
+      <article class="svc" data-reveal>
         <div class="svc-art shot"><span class="svc-n">09</span><img src="assets/eval-run.jpg" alt="An evaluation run against the live model showing seven graded cases with scores, two of them failing" loading="lazy"></div>
         <div class="svc-body">
           <p class="pain svc-pain">It worked in the demo. Nobody can tell you whether it still does.</p>
@@ -491,7 +491,7 @@
           </details>
         </div>
       </article>
-      <article class="svc">
+      <article class="svc" data-reveal>
         <div class="svc-art shot"><span class="svc-n">10</span><img src="assets/ci-pipeline.jpg" alt="A CI pipeline on a pull request: lint, unit, integration and API stages passed, end-to-end running, with two known-flaky specs quarantined" loading="lazy"></div>
         <div class="svc-body">
           <p class="pain svc-pain">Every release is a weekend of clicking, and something still gets through.</p>
@@ -509,7 +509,7 @@
           </details>
         </div>
       </article>
-      <article class="svc">
+      <article class="svc" data-reveal>
         <div class="svc-art shot"><span class="svc-n">11</span><img src="assets/triage.jpg" alt="A failure triage table sorting seven nightly failures into two real bugs, four flaky tests and one environment problem, each with a reason" loading="lazy"></div>
         <div class="svc-body">
           <p class="pain svc-pain">The build is red, and nobody knows which of those failures are real bugs.</p>
@@ -527,7 +527,7 @@
           </details>
         </div>
       </article>
-      <article class="svc">
+      <article class="svc" data-reveal>
         <div class="svc-art shot"><span class="svc-n">12</span><img src="assets/device-matrix.jpg" alt="A release check across six real devices and browsers, with one blocker found on an iPhone SE that every automated check had passed" loading="lazy"></div>
         <div class="svc-body">
           <p class="pain svc-pain">It passes every automated check and still feels broken to the person using it.</p>
@@ -545,7 +545,7 @@
           </details>
         </div>
       </article>
-      <article class="svc">
+      <article class="svc" data-reveal>
         <div class="svc-art shot"><span class="svc-n">13</span><img src="assets/load-test.jpg" alt="A load test chart holding flat to 240 requests per second then climbing sharply, with the connection pool named as the bottleneck" loading="lazy"></div>
         <div class="svc-body">
           <p class="pain svc-pain">It is fine right up until the day it matters.</p>
@@ -563,34 +563,34 @@
           </details>
         </div>
       </article>
+      <div class="proof proof-cell" data-reveal>
+        <b>Where I've done this</b>
+        <p>Visa Direct integration testing at Meezan Bank alongside the Visa and Avanza teams, and a live bill-payment
+        platform at TPS Worldwide. Certified by ACS as an ICT Quality Assurance Engineer and Software Tester.</p>
+      </div>
     </div>
-    <div class="proof">
-      <b>Where I've done this</b>
-      <p class="svc-price-q">Testing work runs at $45 an hour, or fixed-price once we've agreed the scope.</p>
-      <p>Visa Direct integration testing at Meezan Bank alongside the Visa and Avanza teams, and a live bill-payment
-      platform at TPS Worldwide. Certified by ACS as an ICT Quality Assurance Engineer and Software Tester.</p>
-    </div>
+
   </div>
 </section>
 
 <section class="band" id="tools">
   <div class="wrap">
     <h2 class="h-lg">Tools I've worked with.</h2>
-    <p class="lede" style="margin-top:16px">Every tool below is one I've used in a real build or a client project.</p>
+    <p class="lede tools-lede">Every tool below is one I've used in a real build or a client project.</p>
     <div class="tools">
-      <div class="tool-g"><h4>AI models &amp; agents</h4><div class="chips"><span>Claude</span><span>Claude Code</span><span>OpenAI</span><span>Gemini</span><span>Vertex AI</span><span>Vapi</span><span>MCP</span><span>RAG</span></div></div>
-      <div class="tool-g"><h4>Automation</h4><div class="chips"><span>n8n</span><span>Clay</span><span>Apollo</span><span>Instantly</span></div></div>
-      <div class="tool-g"><h4>CRM, booking &amp; messaging</h4><div class="chips"><span>HubSpot</span><span>GoHighLevel</span><span>Cal.com</span><span>Twilio</span><span>WhatsApp Cloud API</span><span>Slack</span><span>Gmail</span></div></div>
-      <div class="tool-g"><h4>Code &amp; data</h4><div class="chips"><span>TypeScript</span><span>Node.js</span><span>Python</span><span>PostgreSQL</span><span>Fastify</span><span>REST APIs</span><span>WordPress</span></div></div>
-      <div class="tool-g"><h4>Testing &amp; evaluation</h4><div class="chips"><span>DeepEval</span><span>Playwright</span><span>Cypress</span><span>Selenium</span><span>SpecFlow</span><span>Postman</span><span>REST Assured</span><span>JMeter</span><span>k6</span><span>BrowserStack</span><span>LambdaTest</span><span>Labelbox</span></div></div>
-      <div class="tool-g"><h4>DevOps &amp; hosting</h4><div class="chips"><span>GitHub Actions</span><span>Azure DevOps</span><span>Docker</span><span>Render</span><span>Supabase</span></div></div>
+      <div class="tool-g" data-reveal><h4>AI models &amp; agents</h4><div class="chips"><span>Claude</span><span>Claude Code</span><span>OpenAI</span><span>Gemini</span><span>Vertex AI</span><span>Vapi</span><span>MCP</span><span>RAG</span></div></div>
+      <div class="tool-g" data-reveal><h4>Automation</h4><div class="chips"><span>n8n</span><span>Clay</span><span>Apollo</span><span>Instantly</span></div></div>
+      <div class="tool-g" data-reveal><h4>CRM, booking &amp; messaging</h4><div class="chips"><span>HubSpot</span><span>GoHighLevel</span><span>Cal.com</span><span>Twilio</span><span>WhatsApp Cloud API</span><span>Slack</span><span>Gmail</span></div></div>
+      <div class="tool-g" data-reveal><h4>Code &amp; data</h4><div class="chips"><span>TypeScript</span><span>Node.js</span><span>Python</span><span>PostgreSQL</span><span>Fastify</span><span>REST APIs</span><span>WordPress</span></div></div>
+      <div class="tool-g" data-reveal><h4>Testing &amp; evaluation</h4><div class="chips"><span>DeepEval</span><span>Playwright</span><span>Cypress</span><span>Selenium</span><span>SpecFlow</span><span>Postman</span><span>REST Assured</span><span>JMeter</span><span>k6</span><span>BrowserStack</span><span>LambdaTest</span><span>Labelbox</span></div></div>
+      <div class="tool-g" data-reveal><h4>DevOps &amp; hosting</h4><div class="chips"><span>GitHub Actions</span><span>Azure DevOps</span><span>Docker</span><span>Render</span><span>Supabase</span></div></div>
     </div>
   </div>
 </section>
 
 <section class="band band-cream">
   <div class="wrap">
-    <div class="cta-card">
+    <div class="cta-card cta-row" data-reveal>
       <h2 class="h-sm">Let's build yours.</h2>
       <p class="lede">Tell me which tool or workflow is slowing you down, and I'll name the first fix.</p>
       <div class="btns">
@@ -654,6 +654,6 @@
 <div class="callbar">
   <a class="btn btn-lime" href="index.html#contact" data-book>Book a 20-min call <i><svg><use href="#arw"/></svg></i></a>
 </div>
-<script src="site.js?v=60"></script>
+<script src="site.js?v=61"></script>
 </body>
 </html>

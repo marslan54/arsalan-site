@@ -462,7 +462,9 @@ const CONFIG = {
   below.forEach(el => el.classList.add('rv-wait'));
   const io = new IntersectionObserver(es => es.forEach(e => {
     if (!e.isIntersecting) return;
-    e.target.classList.add('rv-in'); e.target.classList.remove('rv-wait'); io.unobserve(e.target);
+    const t = e.target; t.classList.add('rv-in'); t.classList.remove('rv-wait'); io.unobserve(t);
+    // hand the element back to its own hover transitions once it has arrived
+    setTimeout(() => t.classList.remove('rv-in'), 700);
   }), { rootMargin: '0px 0px -8% 0px' });
   below.forEach(el => io.observe(el));
 })();

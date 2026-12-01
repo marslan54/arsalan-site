@@ -396,7 +396,7 @@ img{display:block;max-width:100%;height:auto}
 .proof p{font-size:16px;line-height:1.55;margin-top:7px}
 .tools{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px}
 .tool-g{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:22px}
-.tool-g h4{font-size:15px;font-weight:500;margin-bottom:13px}
+.tool-g h4{font-size:15px;font-weight:500;margin:0 0 13px}
 .tool-g .chips{display:flex;flex-wrap:wrap;gap:6px}
 .tool-g .chips span{font-size:12.5px;padding:4px 11px;border-radius:999px;background:var(--cream);color:var(--dim)}
 .band-cream .tool-g .chips span{background:var(--paper)}
@@ -2152,3 +2152,32 @@ figure.rev{margin:0}
   .rv-in,.tl-calc,.tl-guide,.tl-audit,.tl-jump a,.tl-go i{transition:none}
   .tl-calc:hover,.tl-guide:hover,.tl-audit:hover,.tl-jump a:hover{transform:none}
 }
+
+/* ---------- services page: one facts line per section, the proof block fills the testing grid ---------- */
+.svc-facts{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0}
+.svc-facts span{font-size:13.5px;padding:5px 12px;border-radius:999px;border:1px solid var(--line-warm);background:var(--paper);color:var(--dim)}
+.svc-facts span:first-child{background:var(--forest);border-color:var(--forest);color:var(--on-dark);font-weight:500}
+.svc-facts a{display:inline-flex;align-items:center;gap:8px;margin-left:4px;font-size:14.5px;font-weight:600}
+.svc-facts a i{width:26px;height:26px;border-radius:50%;background:var(--lime);display:grid;place-items:center;transition:transform .25s ease}
+.svc-facts a svg{width:12px;height:12px}
+.svc-facts a:hover i{transform:translateX(3px)}
+.svc-body{display:flex;flex-direction:column;flex:1}
+.svc-body .more{align-self:flex-start;margin-top:auto;padding-top:16px;border-bottom:0;background:linear-gradient(var(--lime),var(--lime)) 0 100%/100% 1px no-repeat}
+.proof-cell{margin-top:0;display:flex;flex-direction:column;justify-content:center;padding:32px}
+.proof-cell b{font-size:21px;letter-spacing:-.015em;line-height:1.25}
+.proof-cell p{margin-top:10px}
+.tools-lede{margin-top:16px}
+.svc-facts + .svc-stats{margin-top:18px}
+.svc:hover{transform:translateY(-3px)}
+@media (max-width:620px){
+  .svc-facts span{font-size:12.5px;padding:4px 10px}
+  .svc-facts a{margin-left:0;margin-top:4px;width:100%}
+  .proof-cell{padding:22px}
+  /* the four testing figures stay a 2x2 block on a phone rather than four tall bars */
+  .svc-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .svc-stats .stat{padding:14px}
+  .tools{margin-top:28px;gap:12px}
+  .tool-g{padding:18px}
+  .proof-cell b{font-size:19px}
+}
+@media (prefers-reduced-motion:reduce){.svc:hover{transform:none}.svc-facts a i{transition:none}}
