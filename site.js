@@ -451,3 +451,18 @@ const CONFIG = {
     if (el) player(el, { scene:'.sc', dot:'.nodots', holds, live:'sc-live' });
   });
 })();
+
+// [data-reveal] blocks rise in as they reach the screen. Only blocks still below the fold at load are
+// hidden first, so nothing on the first screen flickers; without script or IntersectionObserver, or with
+// reduced motion, nothing is hidden at all.
+(function(){
+  const els = [...document.querySelectorAll('[data-reveal]')];
+  if (!els.length || !('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const below = els.filter(el => el.getBoundingClientRect().top > innerHeight * 0.92);
+  below.forEach(el => el.classList.add('rv-wait'));
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    e.target.classList.add('rv-in'); e.target.classList.remove('rv-wait'); io.unobserve(e.target);
+  }), { rootMargin: '0px 0px -8% 0px' });
+  below.forEach(el => io.observe(el));
+})();

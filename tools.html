@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=115">
+<link rel="stylesheet" href="site.css?v=118">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -75,90 +75,118 @@
   </nav>
 </div>
 
-<section class="svc-hero svc-banner wrap">
+<section class="svc-hero svc-banner wrap tl-hero">
   <nav class="crumbs" aria-label="Breadcrumb">
     <a href="index.html">Home</a><span aria-hidden="true">/</span><span>Free tools</span>
   </nav>
   <p class="eyebrow"><i></i>Free &middot; no email, no sign-up</p>
   <h1 class="h-lg">Work out whether this is worth doing, before you talk to anyone.</h1>
-  <p class="lede" style="margin-top:22px">Two calculators and four guides. Every figure is quoted from the vendor's or the statistics agency's own page, with the date it was read, so you can check it rather than trust me.</p>
+  <p class="lede">Two calculators and four guides. Every figure is quoted from the vendor's or the statistics agency's own page, with the date it was read, so you can check it rather than trust me.</p>
+  <ul class="tl-facts">
+    <li><b>2</b><span>calculators that run in your browser</span></li>
+    <li><b>4</b><span>guides, 4 to 8 minutes each</span></li>
+    <li><b>0</b><span>email walls or sign-ups</span></li>
+  </ul>
+  <nav class="tl-jump" aria-label="On this page">
+    <a href="#calculators">Calculators <i aria-hidden="true"><svg><use href="#arw"/></svg></i></a>
+    <a href="#guides">Guides <i aria-hidden="true"><svg><use href="#arw"/></svg></i></a>
+  </nav>
 </section>
 
-<section class="band" style="padding-top:52px">
+<section class="band tl-band" id="calculators">
   <div class="wrap">
-    <div class="sec-head">
+    <div class="tl-head" data-reveal>
       <div>
         <p class="eyebrow"><i></i>Calculators</p>
-        <h2 class="h-lg" style="margin-top:14px;max-width:22ch">Put your own numbers in.</h2>
+        <h2 class="h-lg">Put your own numbers in.</h2>
       </div>
+      <p class="tl-hook">The advertised per-minute rate is one of five things you pay for. <b>These add up the other four.</b></p>
     </div>
-    <div class="svc-list keeps">
-      <article class="svc keep">
-        <p class="keepkind">2 minutes</p>
-        <h3 class="h-sm"><a href="voice-agent-cost.html">AI voice agent cost calculator</a></h3>
+    <div class="tl-calcs">
+      <a class="tl-calc" href="voice-agent-cost.html" data-reveal>
+        <p class="tl-meta"><span class="tl-kind">Calculator</span><span>2 min to use</span><span>4 min read</span></p>
+        <h3>AI voice agent cost calculator</h3>
         <p>The advertised per-minute rate is the platform fee alone. This adds transcription, the model, the voice and the phone line, and gives you a monthly range at your call volume. Built from Vapi's published component pricing.</p>
-        <p style="margin-top:14px"><a class="more" href="voice-agent-cost.html">Open the calculator</a></p>
-      </article>
-      <article class="svc keep">
-        <p class="keepkind">2 minutes</p>
-        <h3 class="h-sm"><a href="ai-vs-human-receptionist.html">AI receptionist vs hiring one</a></h3>
+        <div class="tl-out">
+          <span class="tl-out-k">At the default 300 calls of 3 minutes</span>
+          <span class="tl-out-v">$81&ndash;123 <small>a month</small></span>
+          <span class="tl-out-k">or $0.27&ndash;0.41 a call, five line items shown</span>
+        </div>
+        <span class="tl-go">Open the calculator <i aria-hidden="true"><svg><use href="#arw"/></svg></i></span>
+      </a>
+      <a class="tl-calc" href="ai-vs-human-receptionist.html" data-reveal>
+        <p class="tl-meta"><span class="tl-kind">Calculator</span><span>2 min to use</span><span>4 min read</span></p>
+        <h3>AI receptionist vs hiring one</h3>
         <p>A salary is not what an employee costs, and 40 hours is not the 168 your phone rings in. Uses BLS median pay and BLS employer-cost data, and will tell you when hiring a person is the right answer.</p>
-        <p style="margin-top:14px"><a class="more" href="ai-vs-human-receptionist.html">Open the calculator</a></p>
-      </article>
-    </div>
-
-    <div class="sec-head" style="margin-top:72px">
-      <div>
-        <p class="eyebrow"><i></i>Guides</p>
-        <h2 class="h-lg" style="margin-top:14px;max-width:24ch">How the thing actually works.</h2>
-      </div>
-    </div>
-    <div class="svc-list keeps">
-      <article class="svc keep">
-        <p class="keepkind">8 min read</p>
-        <h3 class="h-sm"><a href="ai-voice-agent-cost-breakdown.html">What a voice agent costs per minute</a></h3>
-        <p>The numbers behind the calculator, written out: all five line items at the vendors' published rates, what they total at four call volumes, the fixed costs that catch small deployments, and the method so you can check every figure.</p>
-        <p style="margin-top:14px"><a class="more" href="ai-voice-agent-cost-breakdown.html">Read the breakdown</a></p>
-      </article>
-      <article class="svc keep">
-        <p class="keepkind">4 min read</p>
-        <h3 class="h-sm"><a href="ai-receptionist-home-services.html">An AI receptionist for a home service business</a></h3>
-        <p>What it does on a call, step by step, and the one thing that decides whether it is any use: what it is allowed to say when a caller asks a price.</p>
-        <p style="margin-top:14px"><a class="more" href="ai-receptionist-home-services.html">Read the guide</a></p>
-      </article>
-      <article class="svc keep">
-        <p class="keepkind">4 min read</p>
-        <h3 class="h-sm"><a href="text-back-missed-calls.html">Texting back a missed call in seconds</a></h3>
-        <p>Closing the gap between hanging up and hearing back is easy. Closing it without sounding like a robot, and knowing what happens when they reply, is the work.</p>
-        <p style="margin-top:14px"><a class="more" href="text-back-missed-calls.html">Read the guide</a></p>
-      </article>
-      <article class="svc keep">
-        <p class="keepkind">4 min read</p>
-        <h3 class="h-sm"><a href="stop-ai-agent-inventing-prices.html">How to stop an AI agent inventing prices</a></h3>
-        <p>One invented quote is enough to switch the whole thing off. What prevents it, and how to check before a customer finds out for you.</p>
-        <p style="margin-top:14px"><a class="more" href="stop-ai-agent-inventing-prices.html">Read the guide</a></p>
-      </article>
-      <article class="svc keep">
-        <p class="keepkind">Paid, 5 days</p>
-        <h3 class="h-sm"><a href="audit.html">The two-workflow audit</a></h3>
-        <p>When you want the answer about your own business rather than the general case. Your two most expensive workflows priced per month and ranked. $400 flat, refundable.</p>
-        <p style="margin-top:14px"><a class="more" href="audit.html">See the audit</a></p>
-      </article>
+        <div class="tl-out">
+          <span class="tl-out-k">At the default 300 calls of 3 minutes</span>
+          <span class="tl-out-v">$4,524 <small>vs</small> $81&ndash;123 <small>a month</small></span>
+          <span class="tl-out-k">a person for 40 hours, against an agent for all 168</span>
+        </div>
+        <span class="tl-go">Open the calculator <i aria-hidden="true"><svg><use href="#arw"/></svg></i></span>
+      </a>
     </div>
   </div>
 </section>
 
-<section class="band band-cream">
+<section class="band band-cream tl-band" id="guides">
   <div class="wrap">
-    <div class="honest">
+    <div class="tl-head" data-reveal>
+      <div>
+        <p class="eyebrow"><i></i>Guides</p>
+        <h2 class="h-lg">How the thing actually works.</h2>
+      </div>
+      <p class="tl-hook">Plain answers to the questions people ask before they buy. <b>Each one fits in a coffee break.</b></p>
+    </div>
+    <div class="tl-guides">
+      <a class="tl-guide" href="ai-voice-agent-cost-breakdown.html" data-reveal>
+        <p class="tl-meta"><span class="tl-kind">Reference</span><span>8 min read</span></p>
+        <h3>What a voice agent costs per minute</h3>
+        <p>The numbers behind the calculator, written out: all five line items at the vendors' published rates, what they total at four call volumes, the fixed costs that catch small deployments, and the method so you can check every figure.</p>
+        <span class="tl-go">Read the breakdown <i aria-hidden="true"><svg><use href="#arw"/></svg></i></span>
+      </a>
+      <a class="tl-guide" href="ai-receptionist-home-services.html" data-reveal>
+        <p class="tl-meta"><span class="tl-kind">Guide</span><span>4 min read</span></p>
+        <h3>An AI receptionist for a home service business</h3>
+        <p>What it does on a call, step by step, and the one thing that decides whether it is any use: what it is allowed to say when a caller asks a price.</p>
+        <span class="tl-go">Read the guide <i aria-hidden="true"><svg><use href="#arw"/></svg></i></span>
+      </a>
+      <a class="tl-guide" href="text-back-missed-calls.html" data-reveal>
+        <p class="tl-meta"><span class="tl-kind">Guide</span><span>4 min read</span></p>
+        <h3>Texting back a missed call in seconds</h3>
+        <p>Closing the gap between hanging up and hearing back is easy. Closing it without sounding like a robot, and knowing what happens when they reply, is the work.</p>
+        <span class="tl-go">Read the guide <i aria-hidden="true"><svg><use href="#arw"/></svg></i></span>
+      </a>
+      <a class="tl-guide" href="stop-ai-agent-inventing-prices.html" data-reveal>
+        <p class="tl-meta"><span class="tl-kind">Guide</span><span>4 min read</span></p>
+        <h3>How to stop an AI agent inventing prices</h3>
+        <p>One invented quote is enough to switch the whole thing off. What prevents it, and how to check before a customer finds out for you.</p>
+        <span class="tl-go">Read the guide <i aria-hidden="true"><svg><use href="#arw"/></svg></i></span>
+      </a>
+    </div>
+
+    <a class="tl-audit" href="audit.html" data-reveal>
+      <div>
+        <p class="tl-meta"><span class="tl-kind">Paid audit</span><span>$400 flat</span><span>5 days</span><span>7 min read</span></p>
+        <h3>Want the answer for your business, not the general case?</h3>
+        <p>The two-workflow audit prices your two most expensive workflows per month and ranks what is worth automating. It comes off the build if you go ahead, and you get it back if the answer is no.</p>
+      </div>
+      <span class="btn btn-lime">See the audit <i><svg><use href="#arw"/></svg></i></span>
+    </a>
+  </div>
+</section>
+
+<section class="band tl-band">
+  <div class="wrap">
+    <div class="honest tl-honest" data-reveal>
       <div>
         <p class="eyebrow"><i></i>Why these are free</p>
-        <h2 class="h-lg" style="margin-top:14px;max-width:20ch">No email wall, on purpose.</h2>
+        <h2 class="h-lg">No email wall, on purpose.</h2>
       </div>
       <div class="rules">
-        <p class="lede" style="max-width:none">Asking for an email before showing you a number is a way of charging you for arithmetic. These run in your browser, send nothing anywhere, and work whether or not you ever speak to me.</p>
-        <p class="lede" style="max-width:none">Every figure carries the page it came from and the date it was read. If the date looks old, check the source before you rely on it, and tell me so I can update it.</p>
-        <div class="btns" style="margin-top:8px">
+        <p class="lede">Asking for an email before showing you a number is a way of charging you for arithmetic. These run in your browser, send nothing anywhere, and work whether or not you ever speak to me.</p>
+        <p class="lede">Every figure carries the page it came from and the date it was read. If the date looks old, check the source before you rely on it, and tell me so I can update it.</p>
+        <div class="btns">
           <a class="btn btn-lime" href="contact.html">Book a call <i><svg><use href="#arw"/></svg></i></a>
           <a class="btn btn-line" href="index.html#founder">Who built these <i><svg><use href="#arw"/></svg></i></a>
         </div>
@@ -166,7 +194,6 @@
     </div>
   </div>
 </section>
-
 <footer class="foot">
   <div class="wrap">
     <div class="foot-top">
@@ -220,6 +247,6 @@
 <div class="callbar">
   <a class="btn btn-lime" href="contact.html">Book a 20-min call <i><svg><use href="#arw"/></svg></i></a>
 </div>
-<script src="site.js?v=59"></script>
+<script src="site.js?v=60"></script>
 </body>
 </html>
