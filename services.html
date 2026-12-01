@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=121">
+<link rel="stylesheet" href="site.css?v=122">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -210,6 +210,51 @@
      }
     }
    ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What does an AI agent build cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Each build is a fixed price agreed before work starts: an AI receptionist from $3,500, speed-to-lead from $2,000, an outbound engine from $6,000, a landing page from $1,000, and a custom agent from $2,500. Testing and QA work runs at $45 an hour, or a fixed price once the scope is agreed."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long until it is live?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "About 2 weeks for an AI receptionist, about 1 week for speed-to-lead, 3 to 4 weeks for an outbound engine, 2 to 4 weeks for a custom agent and 5 days for a landing page. You get the go-live date with the quote."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who owns the code and the accounts?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You do. Everything runs in your own accounts, the running costs go to the vendors directly, and the workflows and code are handed over rather than locked to me."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do you stop an agent saying something it should not?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It only states facts it was given, prices come from a list you approved, anything off-script goes to a person, and every agent ships with a test suite and eval set that is run again whenever the model changes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Not sure which service you need?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Start with the two-workflow audit: $400 flat, five working days, your two most expensive workflows priced per month and ranked by what automating them pays back."
+     }
+    }
+   ]
   }
  ]
 }
@@ -237,6 +282,7 @@
       <a href="#agents">AI agents &amp; automation</a>
       <a href="#testing">AI testing &amp; QA</a>
       <a href="#tools">Tools</a>
+      <a href="#prices">Prices</a>
     </div>
   </div>
   <figure class="banner-reel" aria-hidden="true">
@@ -305,6 +351,7 @@
         <div class="svc-body">
           <p class="pain svc-pain">The phone rings while the crew is on site, and voicemail is where those enquiries go to die.</p>
           <h3>AI voice agents</h3>
+          <p class="svc-from">From $3,500 &middot; live in about 2 weeks</p>
           <p>A phone receptionist that answers 24/7, quotes only approved prices, books the job into your calendar during the call and sends emergencies to a person.</p>
           <div class="chips"><span>Vapi</span><span>Twilio</span><span>Claude</span><span>Cal.com</span><span>TypeScript</span></div>
           <details class="inc svc-inc">
@@ -324,6 +371,7 @@
         <div class="svc-body">
           <p class="pain svc-pain">Visitors ask the same five questions every day, and nobody is at the desk at 10pm.</p>
           <h3>AI chatbots &amp; website assistants</h3>
+          <p class="svc-from">Custom build from $2,500 &middot; priced after a scoping call</p>
           <p>A chatbot that answers from your own documents with sources, learns what the visitor needs, scores the lead and hands the chat to you in Slack or WhatsApp.</p>
           <div class="chips"><span>Claude</span><span>RAG</span><span>Postgres</span><span>WhatsApp Cloud API</span><span>Slack</span></div>
           <details class="inc svc-inc">
@@ -343,6 +391,7 @@
         <div class="svc-body">
           <p class="pain svc-pain">The enquiry arrived at 7pm and got its reply the next morning.</p>
           <h3>Speed-to-lead &amp; SMS</h3>
+          <p class="svc-from">From $2,000 &middot; live in about 1 week</p>
           <p>Every missed call, web form and text answered in seconds: the agent qualifies the job, offers real openings, books it and keeps your CRM in sync.</p>
           <div class="chips"><span>n8n</span><span>Twilio</span><span>HubSpot</span><span>Cal.com</span><span>Slack</span></div>
           <details class="inc svc-inc">
@@ -362,6 +411,7 @@
         <div class="svc-body">
           <p class="pain svc-pain">The same information gets typed into three systems by someone who should be doing something else.</p>
           <h3>n8n &amp; AI workflow automation</h3>
+          <p class="svc-from">Custom build from $2,500 &middot; priced after a scoping call</p>
           <p>Lead capture into your CRM, AI agents that research, draft and classify, and approval steps in Slack. Every workflow has dedupe, retries, error logging and alerts.</p>
           <div class="chips"><span>n8n</span><span>Claude</span><span>Gemini</span><span>Postgres</span><span>Slack</span></div>
           <details class="inc svc-inc">
@@ -381,6 +431,7 @@
         <div class="svc-body">
           <p class="pain svc-pain">Outbound stops the week the person doing it gets busy, and never quite restarts.</p>
           <h3>AI outbound &amp; follow-up</h3>
+          <p class="svc-from">From $6,000 &middot; live in 3 to 4 weeks</p>
           <p>Accounts researched and scored, personalised sequences written behind a QA gate that checks every word, and every channel stopped the moment someone replies.</p>
           <div class="chips"><span>Apollo</span><span>Clay</span><span>Claude</span><span>GoHighLevel</span><span>Instantly</span></div>
           <details class="inc svc-inc">
@@ -400,6 +451,7 @@
         <div class="svc-body">
           <p class="pain svc-pain">Two tools that both hold your customer data and have never spoken to each other.</p>
           <h3>AI integrations</h3>
+          <p class="svc-from">Custom build from $2,500 &middot; priced after a scoping call</p>
           <p>OpenAI, Gemini and Claude connected to the tools you already use: your CRM, Slack, Gmail, calendars, Twilio, databases and your own APIs. Structured outputs, guardrails, retries and cost limits built in, with tests.</p>
           <div class="chips"><span>OpenAI</span><span>Gemini</span><span>Claude</span><span>HubSpot</span><span>REST APIs</span></div>
           <details class="inc svc-inc">
@@ -419,6 +471,7 @@
         <div class="svc-body">
           <p class="pain svc-pain">You want an AI assistant on your internal systems without handing it the keys to everything.</p>
           <h3>Custom MCP servers</h3>
+          <p class="svc-from">Custom build from $2,500 &middot; priced after a scoping call</p>
           <p>Model Context Protocol servers so Claude, ChatGPT and other AI agents can use your internal systems safely: scoped tools, authentication, input validation, audit logs and a test for every tool.</p>
           <div class="chips"><span>MCP</span><span>TypeScript</span><span>Python</span><span>Claude</span></div>
           <details class="inc svc-inc">
@@ -438,6 +491,7 @@
         <div class="svc-body">
           <p class="pain svc-pain">The campaign starts Monday and the page is still in somebody's queue.</p>
           <h3>AI landing pages with Claude Code</h3>
+          <p class="svc-from">From $1,000 &middot; live in 5 days</p>
           <p>A Claude Code workflow that builds a landing page from a reference page, your brand rules and a short brief, checks it with 23 automated QA tests and packages it for WordPress.</p>
           <div class="chips"><span>Claude Code</span><span>Python</span><span>WordPress</span></div>
           <details class="inc svc-inc">
@@ -478,6 +532,7 @@
         <div class="svc-body">
           <p class="pain svc-pain">It worked in the demo. Nobody can tell you whether it still does.</p>
           <h3>LLM &amp; AI testing</h3>
+          <p class="svc-from">$45 an hour, or a fixed price once scoped</p>
           <p>Evaluation suites, golden datasets, hallucination and accuracy checks, prompt-injection testing and regression runs across model updates. Experience with model evaluation and training-data quality.</p>
           <div class="chips"><span>DeepEval</span><span>Vertex AI</span><span>Labelbox</span><span>Python</span></div>
           <details class="inc svc-inc">
@@ -496,6 +551,7 @@
         <div class="svc-body">
           <p class="pain svc-pain">Every release is a weekend of clicking, and something still gets through.</p>
           <h3>Test automation</h3>
+          <p class="svc-from">$45 an hour, or a fixed price once scoped</p>
           <p>Web, API and enterprise test suites wired into your pipeline so tests run on every pull request: unit and integration at the base, API in the middle, a lean set of end-to-end tests on top.</p>
           <div class="chips"><span>Playwright</span><span>Cypress</span><span>Selenium</span><span>SpecFlow</span><span>Postman</span><span>GitHub Actions</span></div>
           <details class="inc svc-inc">
@@ -514,6 +570,7 @@
         <div class="svc-body">
           <p class="pain svc-pain">The build is red, and nobody knows which of those failures are real bugs.</p>
           <h3>Agentic QA</h3>
+          <p class="svc-from">$45 an hour, or a fixed price once scoped</p>
           <p>AI agents draft test cases from your tickets, write and repair Playwright tests, and triage every CI failure as a real bug, a flaky test or an environment issue. I review every test and every bug before it reaches your team.</p>
           <div class="chips"><span>Claude</span><span>Playwright</span><span>GitHub Actions</span></div>
           <details class="inc svc-inc">
@@ -532,6 +589,7 @@
         <div class="svc-body">
           <p class="pain svc-pain">It passes every automated check and still feels broken to the person using it.</p>
           <h3>Manual &amp; exploratory testing</h3>
+          <p class="svc-from">$45 an hour, or a fixed price once scoped</p>
           <p>Test plans, regression cycles, UAT, and bug reports a developer can reproduce on the first read, on real phones and tablets plus cloud device labs.</p>
           <div class="chips"><span>BrowserStack</span><span>LambdaTest</span><span>iOS &amp; Android</span></div>
           <details class="inc svc-inc">
@@ -550,6 +608,7 @@
         <div class="svc-body">
           <p class="pain svc-pain">It is fine right up until the day it matters.</p>
           <h3>Performance testing</h3>
+          <p class="svc-from">$45 an hour, or a fixed price once scoped</p>
           <p>Load and stress testing, with findings written for engineers: where it breaks, why, and what to fix first.</p>
           <div class="chips"><span>JMeter</span><span>k6</span></div>
           <details class="inc svc-inc">
@@ -584,6 +643,43 @@
       <div class="tool-g" data-reveal><h4>Code &amp; data</h4><div class="chips"><span>TypeScript</span><span>Node.js</span><span>Python</span><span>PostgreSQL</span><span>Fastify</span><span>REST APIs</span><span>WordPress</span></div></div>
       <div class="tool-g" data-reveal><h4>Testing &amp; evaluation</h4><div class="chips"><span>DeepEval</span><span>Playwright</span><span>Cypress</span><span>Selenium</span><span>SpecFlow</span><span>Postman</span><span>REST Assured</span><span>JMeter</span><span>k6</span><span>BrowserStack</span><span>LambdaTest</span><span>Labelbox</span></div></div>
       <div class="tool-g" data-reveal><h4>DevOps &amp; hosting</h4><div class="chips"><span>GitHub Actions</span><span>Azure DevOps</span><span>Docker</span><span>Render</span><span>Supabase</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band band-cream" id="prices">
+  <div class="wrap">
+    <div class="tl-head" data-reveal>
+      <div>
+        <p class="eyebrow"><i></i>Prices and questions</p>
+        <h2 class="h-lg">What it costs, at a glance.</h2>
+      </div>
+      <p class="tl-hook">Fixed prices, agreed before work starts. <b>You own the code and the accounts.</b></p>
+    </div>
+    <div class="price-table" data-reveal>
+      <table>
+        <thead><tr><th scope="col">Service</th><th scope="col">What it does</th><th scope="col">Price</th><th scope="col">Live in</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">AI receptionist</th><td>Answers calls, quotes approved prices, books the job</td><td>From $3,500</td><td>About 2 weeks</td></tr>
+          <tr><th scope="row">Speed-to-lead</th><td>Texts back missed calls and forms in seconds, books</td><td>From $2,000</td><td>About 1 week</td></tr>
+          <tr><th scope="row">Outbound engine</th><td>Researched, QA-checked sequences that stop on reply</td><td>From $6,000</td><td>3 to 4 weeks</td></tr>
+          <tr><th scope="row">Custom AI agent</th><td>One agent for one job in your own tools</td><td>From $2,500</td><td>2 to 4 weeks</td></tr>
+          <tr><th scope="row">Landing page</th><td>Built and QA-checked with Claude Code</td><td>From $1,000</td><td>5 days</td></tr>
+          <tr><th scope="row">Testing &amp; QA</th><td>LLM evals, automation, manual, performance</td><td>$45 an hour</td><td>Scoped per job</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="svc-revs" data-reveal>
+      <figure><blockquote>&ldquo;It was a great experience working with Muhammad. I can definitely recommend him!&rdquo;</blockquote><figcaption>Senior beta and QA testing, trading platform &middot; Verified Upwork review, 5.0</figcaption></figure>
+      <figure><blockquote>&ldquo;Very good experience. Highly recommend.&rdquo;</blockquote><figcaption>Atlassian Confluence app testing &middot; Verified Upwork review, 5.0</figcaption></figure>
+    </div>
+    <h3 class="h-sm svc-faq-h">Questions clients ask</h3>
+    <div class="faqs svc-faqs">
+      <details><summary>What does an AI agent build cost?</summary><p>Each build is a fixed price agreed before work starts: an AI receptionist from $3,500, speed-to-lead from $2,000, an outbound engine from $6,000, a landing page from $1,000, and a custom agent from $2,500. Testing and QA work runs at $45 an hour, or a fixed price once the scope is agreed.</p></details>
+      <details><summary>How long until it is live?</summary><p>About 2 weeks for an AI receptionist, about 1 week for speed-to-lead, 3 to 4 weeks for an outbound engine, 2 to 4 weeks for a custom agent and 5 days for a landing page. You get the go-live date with the quote.</p></details>
+      <details><summary>Who owns the code and the accounts?</summary><p>You do. Everything runs in your own accounts, the running costs go to the vendors directly, and the workflows and code are handed over rather than locked to me.</p></details>
+      <details><summary>How do you stop an agent saying something it should not?</summary><p>It only states facts it was given, prices come from a list you approved, anything off-script goes to a person, and every agent ships with a test suite and eval set that is run again whenever the model changes.</p></details>
+      <details><summary>Not sure which service you need?</summary><p>Start with the two-workflow audit: $400 flat, five working days, your two most expensive workflows priced per month and ranked by what automating them pays back.</p></details>
     </div>
   </div>
 </section>

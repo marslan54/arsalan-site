@@ -2181,3 +2181,40 @@ figure.rev{margin:0}
   .proof-cell b{font-size:19px}
 }
 @media (prefers-reduced-motion:reduce){.svc:hover{transform:none}.svc-facts a i{transition:none}}
+
+/* ---------- short answer: the direct answer, in two lines, right under the intro (for readers and answer engines) ---------- */
+.short-answer{margin-top:22px;max-width:68ch;padding:16px 20px 17px;border-left:3px solid var(--lime);background:var(--paper);border-radius:0 14px 14px 0;
+  font-size:16.5px;line-height:1.55;color:var(--forest)}
+.short-answer span{display:block;font-size:12px;font-weight:650;letter-spacing:.07em;text-transform:uppercase;color:var(--dim);margin-bottom:4px}
+.short-answer b{font-weight:600}
+@media (max-width:620px){.short-answer{font-size:15.5px;padding:14px 16px}}
+
+/* ---------- services: price on every card, a price table, two real reviews and an FAQ ---------- */
+.svc-from{margin:6px 0 0!important;font-size:13.5px!important;font-weight:600;color:var(--forest)!important}
+.price-table{overflow-x:auto;border:1px solid var(--line-warm);border-radius:var(--r);background:var(--paper)}
+.price-table table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}
+.price-table th,.price-table td{text-align:left;padding:15px 20px;border-bottom:1px solid var(--line-warm);vertical-align:top}
+.price-table thead th{font-size:12px;font-weight:650;letter-spacing:.07em;text-transform:uppercase;color:var(--dim);background:var(--cream)}
+.price-table tbody th{font-weight:600}
+.price-table td{color:var(--dim)}
+.price-table td:nth-child(3){color:var(--forest);font-weight:600;white-space:nowrap}
+.price-table tbody tr:last-child th,.price-table tbody tr:last-child td{border-bottom:0}
+.svc-revs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px}
+.svc-revs figure{margin:0;background:var(--forest);color:var(--on-dark);border-radius:var(--r);padding:26px 28px}
+.svc-revs blockquote{margin:0 0 12px;font-size:19px;line-height:1.35;letter-spacing:-.012em;font-weight:500}
+.svc-revs figcaption{font-size:13.5px;color:var(--on-dark-dim)}
+.svc-faq-h{margin:48px 0 0}
+.svc-faqs{margin-top:18px}
+@media (max-width:620px){
+  .price-table table{min-width:0}
+  .price-table th,.price-table td{padding:12px 12px;font-size:14px}
+  .price-table th:nth-child(2),.price-table td:nth-child(2){display:none}
+  .price-table td:nth-child(3){white-space:normal}
+  .svc-revs{grid-template-columns:1fr;gap:12px}
+  .svc-revs figure{padding:20px}
+  .svc-revs blockquote{font-size:17px}
+  .svc-faq-h{margin-top:36px}
+}
+.tl-faq{margin-top:48px}
+.tl-faq .faqs{margin-top:16px}
+@media (max-width:620px){.tl-faq{margin-top:36px}}
